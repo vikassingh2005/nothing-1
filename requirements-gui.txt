@@ -1,0 +1,4 @@
+# GUI / TUI frontends (optional extras)
+# Desktop GUI (PyQt6):      pip install PyQt6
+# Terminal UI (Textual):    pip install textual
+# Tkinter GUI requires no extra install (bundled with Python)

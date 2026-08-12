@@ -1,0 +1,9 @@
+# Core capture engine (required)
+scapy>=2.4.1
+
+# Desktop GUI (optional) — pip install -r requirements-gui.txt
+# PyQt6>=6.5
+# tkinter is built into Python (python.org Windows installer includes it)
+
+# Terminal UI (optional)
+# textual>=0.60
